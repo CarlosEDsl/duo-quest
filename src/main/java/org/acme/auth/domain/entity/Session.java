@@ -1,11 +1,13 @@
 package org.acme.auth.domain.entity;
 
+import lombok.Getter;
 import org.acme.auth.domain.enums.SessionStatus;
 
 import java.math.BigInteger;
 import java.time.Instant;
 import java.util.UUID;
 
+@Getter
 public class Session {
     private final UUID id;
     private final User user;
@@ -54,43 +56,4 @@ public class Session {
         return session;
     }
 
-    public UUID getId() {
-        return id;
-    }
-
-    public User getUser() {
-        return user;
-    }
-
-    public Instant getExpiresAt() {
-        return expiresAt;
-    }
-
-    public Instant getRevokedAt() {
-        return revokedAt;
-    }
-
-    public Instant getCreatedAt() {
-        return createdAt;
-    }
-
-    public Instant getLastActivity() {
-        return lastActivity;
-    }
-
-    public String getIpAddress() {
-        return ipAddress;
-    }
-
-    public String getUserAgent() {
-        return userAgent;
-    }
-
-    public String getDeviceName() {
-        return deviceName;
-    }
-
-    public SessionStatus getStatus() {
-        return status;
-    }
 }

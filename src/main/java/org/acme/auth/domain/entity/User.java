@@ -1,5 +1,6 @@
 package org.acme.auth.domain.entity;
 
+import lombok.Getter;
 import org.acme.auth.domain.enums.UserRole;
 
 import java.time.Instant;
@@ -7,6 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
 
+@Getter
 public class User {
     private final UUID id;
     private final String email;
@@ -29,31 +31,4 @@ public class User {
         sessions.add(session);
     }
 
-    public List<Session> getSessions() {
-        return sessions;
-    }
-
-    public String getEmail() {
-        return email;
-    }
-
-    public String getUsername() {
-        return username;
-    }
-
-    public UserRole getRole() {
-        return role;
-    }
-
-    public UUID getId() {
-        return id;
-    }
-
-    public String getPasswordHash() {
-        return passwordHash;
-    }
-
-    public Instant getCreatedAt() {
-        return createdAt;
-    }
 }
